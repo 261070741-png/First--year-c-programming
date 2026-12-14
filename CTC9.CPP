@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-    int num1, num2, sum;
+    int num1, num2, sub,sum;
 
 
     printf("Enter first number: ");
@@ -14,6 +14,9 @@ int main() {
     sum = num1 + num2;
 
     printf("Sum = %d\n", sum);
+ sub = num1 - num2;
+
+    printf("Sub = %d\n", sub);
 
     return 0;
 }
